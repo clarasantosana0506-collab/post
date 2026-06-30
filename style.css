@@ -1,0 +1,21 @@
+article {
+    display: flex;
+    /* 1. Altera o conteúdo para exibição em linha (um ao lado do outro) */
+    flex-direction: row; 
+    
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    border: 1px solid #183C63;
+    margin: 16px;
+    gap: 16px;
+    padding: 16px;
+    
+    /* 2. Ajusta os cards para ocuparem 100% da largura da página */
+    flex: 1 1 100%; 
+}
+
+/* 3. Utiliza align-self em um elemento interno (ex: a imagem) para quebrar o alinhamento padrão */
+article img {
+    align-self: flex-start; /* Posiciona a imagem no topo do card horizontal */
+}
